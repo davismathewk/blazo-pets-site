@@ -1,0 +1,25 @@
+# Working files, not part of the site
+_backup-*/
+.claude/
+.playwright/
+design-reference/
+scratch/
+outputs/
+SKILL.md
+skills-lock.json
+*.md
+.DS_Store
+.env*
+*.pem
+*.key
+node_modules/
+
+# Assets the page does not load
+assets/hero.mp4
+assets/card-care.jpg
+assets/card-food.jpg
+assets/card-grooming.jpg
+assets/blazo-logo.png
+assets/wordmark-inline.png
+assets/wordmark-inline-blue.png
+assets/dibaq-sense-duck-turkey.webp

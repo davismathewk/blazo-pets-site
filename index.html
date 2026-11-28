@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>BLAZO PETS — Grooming, Care &amp; Nutrition Studio</title>
+  <meta name="description" content="Gentle one-on-one pet grooming, wholesome nutrition, and botanical coat care at BLAZO PETS." />
+
+  <!-- ========================================================================
+       TRICOLOR THEME & STUDIO LOCATION CONFIG
+       Change these 3 hex values anytime to swap the non-hero website palette.
+       ======================================================================== -->
+  <style id="tricolor-theme">
+    :root {
+      --tri-accent:  #B5482A; /* Color 1: Terracotta    (Buttons, Highlights & Accents) */
+      --tri-primary: #0F2A47; /* Color 2: Midnight Navy (Headings, Deep Panels & Ink)   */
+      --tri-surface: #F6F3EE; /* Color 3: Warm Ivory    (Page Canvas & Light Surfaces)  */
+    }
+  </style>
+  <script id="studio-config">
+    window.BLAZO_CONFIG = {
+      mapQuery: 'Blazopets, Mayura Tower, College Junction, Kothamangalam, Kerala 686691',
+      mapLabel: 'BLAZO PETS · College Junction, Kothamangalam'
+    };
+  </script>
+
+  <link rel="preload" href="assets/studio-bg.jpg" as="image" />
+  <link rel="preload" href="assets/milkyway.ttf?v=20261128r" as="font" type="font/ttf" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261128r" />
+  <link rel="stylesheet" href="contact.css?v=20261128r" />
+  <style id="blazo-loader-critical">
+    #site-header,.hero-ref-header,.hero-ref-header.is-scrolled{background:transparent!important;background-color:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:none!important;box-shadow:none!important}
+    .blazo-loader{position:fixed;inset:0;z-index:999999;background-color:#2A98D8;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .42s cubic-bezier(.22,1,.36,1),visibility .42s cubic-bezier(.22,1,.36,1)}
+    .blazo-loader::before{content:"";position:absolute;inset:0;background:#2A98D8 url("assets/studio-bg.jpg") 28% 50%/cover no-repeat}
+    .blazo-loader.is-exiting{background-color:transparent;opacity:1;visibility:visible;pointer-events:none;transition:none}
+    .blazo-loader.is-exiting::before{opacity:0;transition:opacity .55s cubic-bezier(.4,0,.2,1) .08s}
+    .blazo-loader.is-gone{transition:none}
+    html.blazo-loading,html.blazo-loading body{overflow:hidden!important}
+    html.blazo-loading .blazo-loader{opacity:1;visibility:visible;pointer-events:auto;transition:none}
+    html.blazo-loading.blazo-loading-fadein .blazo-loader{transition:opacity .18s ease-out,visibility .18s ease-out}
+    html.blazo-gate-locked body>*:not(#blazo-loader):not(script):not(iframe){visibility:hidden!important}
+    html.blazo-loading body *:not(#blazo-loader):not(#blazo-loader *){animation-play-state:paused!important}
+    .blazo-dog-svg{position:relative;z-index:1;width:min(136px,24vw,22vh);height:auto;display:block;user-select:none;pointer-events:none;overflow:visible;will-change:transform}
+    .blazo-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+  <script>
+    (function(){if(location.search.indexOf('blazo_preload=1')!==-1)return;try{var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];if(n&&n.type==='reload'){sessionStorage.removeItem('blazo_two_page_gate_v1');sessionStorage.removeItem('blazo_loaded_pages_v1');sessionStorage.removeItem('blazo_nav_curtain_v1');sessionStorage.removeItem('blazo_anim_epoch_v1');}var g=sessionStorage.getItem('blazo_two_page_gate_v1')==='1';var p=JSON.parse(sessionStorage.getItem('blazo_loaded_pages_v1')||'[]');if(!g||p.length<1){L();}}catch(e){L();}function L(){var r=document.documentElement;r.classList.add('blazo-loading','blazo-gate-locked');try{if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('blazo-entrance');}catch(x){}}})();
+  </script>
+</head>
+<body class="continuous-site">
+  <!-- Walking Dog Loading Screen -->
+  <div id="blazo-loader" class="blazo-loader" role="status" aria-live="polite" aria-label="Loading BLAZO PETS">
+    <span class="blazo-sr-only">Loading BLAZO PETS, please wait…</span>
+    <svg class="blazo-dog-svg" viewBox="75 35 250 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <ellipse id="blazo-dog-shadow" cx="183" cy="272" rx="62" ry="4.6" fill="#0A3A66" opacity="0.2"/>
+      <g id="blazo-dog-far-limbs">
+        <path id="blazo-leg-far-back" d="M147 216 L157 240 L166 264 L172.2 264.2" stroke="#BDBFC1" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="blazo-leg-far-front" d="M213 216 L203 240 L194 264 L200.2 264.3" stroke="#BDBFC1" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="blazo-dog-body-group">
+        <g id="blazo-dog-tail" transform="translate(116, 175)">
+          <line x1="0" y1="0" x2="-15" y2="-28" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+        </g>
+        <path id="blazo-dog-torso" d="M124 167 H201 V154 H245 V168 C248 178 248 193 244 205 C239 221 226 232 208 232 H148 C126 232 110 216 110 194 V181 C110 173 116 167 124 167 Z" fill="#FFFFFF"/>
+        <g id="blazo-dog-head-group">
+          <g id="blazo-ear-far" transform="translate(228, 77)">
+            <path d="M-7.5 3 C-7.5 -9 -5.2 -20 0 -20 C5.2 -20 7.5 -9 7.5 3 Z" fill="#BDBFC1"/>
+          </g>
+          <path d="M201 142 L203.5 75 H229 C239 75 245 81 248 90 H288 C295 90 299 95 299 103 V114 C299 129 288 139 272 139 H245 V142 Z" fill="#FFFFFF"/>
+          <g id="blazo-ear-near" transform="translate(212, 77)">
+            <path d="M-8.5 3 C-8.5 -10 -5.6 -21 0 -21 C5.6 -21 8.5 -10 8.5 3 Z" fill="#FFFFFF"/>
+            <path d="M-2 2 C-2 -6.5 0 -14 2.6 -14 C5 -14 5.8 -6.5 5.4 2 Z" fill="#C2C4C6"/>
+          </g>
+          <ellipse cx="295.5" cy="97" rx="9.5" ry="11.5" transform="rotate(-8 295.5 97)" fill="#000000"/>
+          <path d="M236 104 Q243 110.5 250 104" stroke="#000000" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+          <rect x="199.5" y="140.5" width="47" height="14" fill="#000000"/>
+          <g id="blazo-collar-tag" transform="translate(246.5, 150)">
+            <circle cx="2.5" cy="5.5" r="7.2" fill="#9A9C9F" stroke="#000000" stroke-width="2.6"/>
+          </g>
+        </g>
+      </g>
+      <g id="blazo-dog-near-limbs">
+        <path id="blazo-leg-near-back" d="M137 216 L127 240 L118 264 L124.2 264.3" stroke="#FFFFFF" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="blazo-leg-near-front" d="M223 216 L233 240 L242 264 L248.2 264.2" stroke="#FFFFFF" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </svg>
+  </div>
+  <script src="loader.js?v=20261128r"></script>
+
+  <a class="skip-link" href="#site-main">Skip to main content</a>
+
+  <!-- ========================================================================
+       Persistent Header with Smooth Gliding Pill Navigation
+       ======================================================================== -->
+  <header class="hero-ref-header" id="site-header">
+    <a href="#home" class="hero-brand-lockup" aria-label="BLAZO PETS Home">
+      <svg class="hero-emblem-svg" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M47 64.5C39.5 69.5 28.5 70 20 64.8C10.5 59 6.5 47.5 8.2 35.8C9.8 24.5 16.8 15.8 27.5 12.8C22 16.8 17.5 23.2 15.8 31.2C13.8 40.8 16.5 51.2 23.5 58.2C30.2 64.8 39.5 66.2 47 64.5Z" fill="currentColor"/>
+        <path d="M16 25C22 18 31 14.5 41 16.5M21 19C26 12.5 33.5 10 40 11.2M13 32C17.5 25.5 24.5 21.5 32.5 21" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+        <ellipse cx="14" cy="18" rx="3.4" ry="1.7" transform="rotate(-35 14 18)" fill="currentColor"/>
+        <ellipse cx="21" cy="11.5" rx="3.6" ry="1.8" transform="rotate(-25 21 11.5)" fill="currentColor"/>
+        <ellipse cx="29.5" cy="8.2" rx="3.8" ry="1.8" transform="rotate(-10 29.5 8.2)" fill="currentColor"/>
+        <ellipse cx="38.5" cy="8.8" rx="3.6" ry="1.7" transform="rotate(12 38.5 8.8)" fill="currentColor"/>
+        <ellipse cx="46.5" cy="12.5" rx="3.5" ry="1.7" transform="rotate(28 46.5 12.5)" fill="currentColor"/>
+        <ellipse cx="52.5" cy="18.2" rx="3.4" ry="1.6" transform="rotate(40 52.5 18.2)" fill="currentColor"/>
+        <ellipse cx="44" cy="18.5" rx="3.3" ry="1.6" transform="rotate(20 44 18.5)" fill="currentColor"/>
+        <ellipse cx="34.5" cy="14.5" rx="3.4" ry="1.6" transform="rotate(5 34.5 14.5)" fill="currentColor"/>
+        <ellipse cx="9.5" cy="24.5" rx="3.2" ry="1.5" transform="rotate(-48 9.5 24.5)" fill="currentColor"/>
+        <path d="M21 37.5L35.5 26.5L51.5 36.8L48.2 40.5L35.8 32.8L22.8 43.2L21 37.5Z" fill="currentColor"/>
+        <path d="M23.5 62.5C23.5 56.5 26.5 51.8 30.2 49.2C30.5 46.2 31.8 43.2 34.5 42.5C36.8 42 38.8 43.2 39.5 44.8L42.2 45.6C42.6 46.8 41.6 48.2 39.8 48.5C38.5 48.8 37.6 50.2 37.8 52.5L38.4 64.5L23.5 62.5Z" fill="currentColor"/>
+        <path d="M40.8 64.5L41.4 55.8C41.6 53.5 42.8 52 44.2 51.5L44.4 48.2L46.4 50.2C47.2 50 48 50 48.8 50.2L50.8 48.2L51 51.5C52.2 52.2 53 54 53 56.5L52.6 63.8L40.8 64.5Z" fill="currentColor"/>
+      </svg>
+      <span class="hero-wordmark-text">BLAZO PETS</span>
+    </a>
+
+    <nav class="site-nav-wrap" id="site-nav-wrap" aria-label="Main navigation">
+      <span class="nav-sliding-pill no-anim" id="nav-pill" aria-hidden="true"></span>
+      <ul class="hero-ref-nav" id="main-nav-list">
+        <li><a href="#home" data-section="home" class="is-active" aria-current="location">Home</a></li>
+        <li><a href="#service" data-section="service">Service</a></li>
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="site-main">
+    <!-- ======================================================================
+         SECTION 1: HOME — Studio Hero Stage
+         ====================================================================== -->
+    <section id="home" class="hero-ref-stage" aria-label="BLAZO PETS Studio Hero">
+      <img src="assets/studio-bg.jpg" alt="" class="hero-studio-bg" aria-hidden="true" />
+
+      <video
+        id="dog-loop"
+        class="hero-dog-video hero-dog-loop"
+        src="assets/dog-loop.mp4?v=20261128f"
+        preload="auto"
+        loop
+        muted
+        playsinline
+      ></video>
+
+      <video
+        id="dog-intro"
+        class="hero-dog-video hero-dog-intro"
+        src="assets/dog-intro.mp4?v=20261128f"
+        preload="auto"
+        autoplay
+        muted
+        playsinline
+      ></video>
+
+      <div class="hero-right-brand">
+        <img src="assets/title.png" alt="BLAZO PETS" class="hero-main-logo" />
+        <div class="hero-floor-shadow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 1b: FEATURING DIBAQ SENSE — product carousel (data in featured.js)
+         ====================================================================== -->
+    <section id="featured" class="feat-section" aria-labelledby="featured-heading">
+      <div class="feat-head">
+        <h2 id="featured-heading" class="feat-title">Featuring Dibaq Sense</h2>
+      </div>
+
+      <div class="feat-carousel" id="feat-carousel" role="region" aria-roledescription="carousel" aria-label="Dibaq Sense products. Use the left and right arrow keys to browse." tabindex="0" hidden>
+        <div class="feat-stage" id="feat-stage">
+          <div class="feat-card" id="feat-card">
+            <div class="feat-card-top">
+              <span class="feat-card-brand" id="feat-brand">Dibaq Sense</span>
+              <h3 class="feat-card-name" id="feat-name"></h3>
+              <p class="feat-card-desc" id="feat-desc"></p>
+            </div>
+            <div class="feat-card-bottom">
+              <a class="feat-wa" id="feat-wa" href="https://wa.me/919895212801" target="_blank" rel="noopener noreferrer" aria-label="Ask about this product on WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8.01 12.27C8.14 12.44 9.76 14.94 12.25 16.01C14.34 16.91 14.77 16.73 15.22 16.69C15.68 16.65 16.69 16.09 16.9 15.51C17.1 14.93 17.1 14.43 17.04 14.33C16.97 14.23 16.81 14.17 16.56 14.04C16.31 13.92 15.09 13.31 14.87 13.23C14.64 13.15 14.48 13.11 14.31 13.36C14.15 13.61 13.67 14.17 13.53 14.33C13.38 14.5 13.24 14.52 12.99 14.4C12.74 14.27 11.94 14.01 11 13.17C10.26 12.51 9.77 11.7 9.62 11.45C9.48 11.2 9.61 11.07 9.73 10.95C9.84 10.84 9.98 10.66 10.1 10.51C10.23 10.37 10.27 10.26 10.35 10.1C10.43 9.93 10.39 9.79 10.33 9.66C10.27 9.54 9.77 8.32 9.56 7.82C9.36 7.34 9.16 7.35 9.01 7.34C8.86 7.33 8.7 7.33 8.53 7.33Z"/>
+                </svg>
+                <span>Ask on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+          <ul class="feat-track" id="feat-track" aria-hidden="true"></ul>
+        </div>
+
+        <div class="feat-controls">
+          <button type="button" class="feat-arrow" id="feat-prev" aria-controls="feat-stage" aria-label="Previous product">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <ul class="feat-dots" id="feat-dots" hidden></ul>
+          <button type="button" class="feat-arrow" id="feat-next" aria-controls="feat-stage" aria-label="Next product">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <p class="blazo-sr-only" id="feat-status" aria-live="polite"></p>
+      </div>
+      <noscript><p class="feat-fallback">Please turn on JavaScript to see our featured products.</p></noscript>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: SERVICE — Bento Showcase
+         ====================================================================== -->
+    <section id="service" class="bento-services-section" aria-labelledby="services-heading">
+      <div class="bento-hero">
+        <h2 id="services-heading" class="bento-title">Our Services</h2>
+        <noscript><p class="bento-hint">Please turn on JavaScript to see our services.</p></noscript>
+      </div>
+      <ul class="bento-grid" id="grid"></ul>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: ABOUT — Studio Story
+         ====================================================================== -->
+    <section id="about" class="about-continuous-section" aria-labelledby="about-heading">
+      <div class="about-inner">
+        <div class="about-banner">
+          <img class="about-banner-img" src="assets/about-banner.jpg?v=20261128r" alt="A groomer brushing a Shih Tzu on a grooming table" width="1080" height="676" loading="lazy" decoding="async" />
+          <h2 id="about-heading" class="about-heading">About Us</h2>
+        </div>
+
+        <div class="about-body">
+          <div class="about-story">
+          <div class="about-story-lead">
+          <span class="about-chip">Our Story</span>
+          <p class="about-statement">Passion for pets. <span class="about-statement-muted">Excellence in care.</span> Commitment to quality.</p>
+          <p class="about-lead-text">Since 2019, BLAZO PETS has been part of the pet world through dog shows, professional grooming, pet products and distribution. Raising several show champions and nearly eight years of professional grooming have taught us each breed&rsquo;s coat, nutrition and care needs.</p>
+          <p class="about-lead-text">Every food, shampoo and accessory we recommend is first used and tested with our own dogs.</p>
+          </div>
+
+          <figure class="about-quote">
+            <blockquote>
+              <p>&ldquo;Our philosophy is simple: we recommend only the products we have personally experienced and trust.&rdquo;</p>
+              <p>&ldquo;Our vision is to make BLAZO PETS one of Kerala&rsquo;s most trusted pet care brands, where pet owners find everything they need under one trusted name.&rdquo;</p>
+            </blockquote>
+            <figcaption>Divya Basil, Founder / Manager</figcaption>
+          </figure>
+          </div>
+
+          <div class="about-growth">
+            <div class="about-growth-main">
+              <span class="about-chip">Growing Across South Kerala</span>
+              <h3 id="about-growth-heading" class="about-growth-title">From Kothamangalam to Pala, Ernakulam, Kottayam and beyond.</h3>
+              <p class="about-lead-text">Our first BLAZO PETS outlet is open in Kothamangalam. It is the start of a trusted pet care network across South Kerala.</p>
+              <ul class="about-cities" role="list" aria-label="Locations">
+                <li class="is-open">Kothamangalam <span>Now open</span></li>
+                <li>Pala <span>Coming soon</span></li>
+                <li>Ernakulam <span>Coming soon</span></li>
+                <li>Kottayam <span>Coming soon</span></li>
+              </ul>
+            </div>
+            <div class="about-growth-side">
+              <p class="about-growth-label">What we are bringing</p>
+              <ul class="about-formats" role="list">
+                <li>Premium pet shops</li>
+                <li>Professional dog grooming centres</li>
+                <li>Pet food &amp; accessories distribution</li>
+                <li>Pet boarding facilities</li>
+                <li>Professional grooming academies</li>
+                <li>Complete pet care solutions</li>
+              </ul>
+            </div>
+            <p class="about-growth-close">More than a pet store, a complete world of pet care.</p>
+          </div>
+
+          <div class="about-reviews">
+          <span class="about-chip">Happy Customers</span>
+          <ul class="review-grid" role="list">
+          <li class="review-card">
+            <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-1">
+              <span class="review-photo" aria-hidden="true">
+                <img src="assets/review-1.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 30%;" />
+              </span>
+              <span class="review-plus" aria-hidden="true"></span>
+              <span class="review-name">Ananya</span>
+              <span class="review-pet">Mochi, Shiba Inu</span>
+            </button>
+            <p class="review-text" id="review-text-1">&ldquo;Mochi used to be nervous at grooming. The team here was patient and gentle, and she came home fluffy, calm and happy.&rdquo;</p>
+          </li>
+          <li class="review-card">
+            <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-2">
+              <span class="review-photo" aria-hidden="true">
+                <img src="assets/review-2.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 50%;" />
+              </span>
+              <span class="review-plus" aria-hidden="true"></span>
+              <span class="review-name">Meera</span>
+              <span class="review-pet">Bruno, French Bulldog</span>
+            </button>
+            <p class="review-text" id="review-text-2">&ldquo;They helped me choose the right food for Bruno&rsquo;s sensitive tummy. Honest advice, no pushy selling, and he loves it.&rdquo;</p>
+          </li>
+          <li class="review-card">
+            <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-3">
+              <span class="review-photo" aria-hidden="true">
+                <img src="assets/review-3.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 45%;" />
+              </span>
+              <span class="review-plus" aria-hidden="true"></span>
+              <span class="review-name">Sneha</span>
+              <span class="review-pet">Cookie, Corgi</span>
+            </button>
+            <p class="review-text" id="review-text-3">&ldquo;Cookie gets excited the moment we walk in. Friendly staff, quality products, and she always leaves smelling lovely.&rdquo;</p>
+          </li>
+          </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: CONTACT — Studio Contact & Direct Owner WhatsApp
+         ====================================================================== -->
+    <section id="contact" class="contact-continuous-section" aria-label="Contact Us">
+      <!-- Studio Blue Contact Banner -->
+      <div class="contact-studio-hero">
+        <img src="assets/studio-bg.jpg" alt="" class="contact-hero-bg" aria-hidden="true" />
+        <div class="contact-hero-scrim" aria-hidden="true"></div>
+
+        <div class="studio-wrap contact-hero-inner">
+          <div class="contact-hero-copy">
+            <h2>Reach our pet studio or chat with the owner</h2>
+            <p>
+              Call the front desk for one-on-one grooming appointments, email us about botanical coat care, or message the BLAZO PETS owner directly on WhatsApp.
+            </p>
+
+            <div class="contact-hero-actions">
+              <a
+                href="https://wa.me/919895212801?text=Hi%20BLAZO%20PETS!%20I%20would%20like%20to%20connect%20with%20the%20owner."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="studio-btn studio-btn-cream"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8.01 12.27C8.14 12.44 9.76 14.94 12.25 16.01C14.34 16.91 14.77 16.73 15.22 16.69C15.68 16.65 16.69 16.09 16.9 15.51C17.1 14.93 17.1 14.43 17.04 14.33C16.97 14.23 16.81 14.17 16.56 14.04C16.31 13.92 15.09 13.31 14.87 13.23C14.64 13.15 14.48 13.11 14.31 13.36C14.15 13.61 13.67 14.17 13.53 14.33C13.38 14.5 13.24 14.52 12.99 14.4C12.74 14.27 11.94 14.01 11 13.17C10.26 12.51 9.77 11.7 9.62 11.45C9.48 11.2 9.61 11.07 9.73 10.95C9.84 10.84 9.98 10.66 10.1 10.51C10.23 10.37 10.27 10.26 10.35 10.1C10.43 9.93 10.39 9.79 10.33 9.66C10.27 9.54 9.77 8.32 9.56 7.82C9.36 7.34 9.16 7.35 9.01 7.34C8.86 7.33 8.7 7.33 8.53 7.33Z"/>
+                </svg>
+                <span>WhatsApp the Owner</span>
+              </a>
+              <a href="#whatsapp-owner" class="studio-btn studio-btn-outline-light">
+                Pre-fill a WhatsApp Note &darr;
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-hero-mark" aria-hidden="true">
+            <img src="assets/title.png" alt="" class="contact-hero-logo" />
+            <div class="contact-hero-shadow"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- General Contact Information (Phone & Email) -->
+      <div class="contact-general-section" aria-labelledby="general-info-heading">
+        <div class="studio-wrap">
+          <div class="studio-section-head">
+            <h2 id="general-info-heading">General studio contact</h2>
+            <p>
+              Reach our studio desk directly by phone or email for bookings and inquiries.
+            </p>
+          </div>
+
+          <div class="general-info-grid">
+            <!-- Phone Card -->
+            <article class="general-card">
+              <div class="general-card-body">
+                <div class="general-card-head">
+                  <span class="general-card-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <span class="general-card-label">Phone</span>
+                </div>
+                <a href="tel:+919895212801" class="general-primary-link" id="studio-phone-text">+91 98952 12801</a>
+                <p class="general-note">Same-day slot checks, bookings, and pet pick-up updates.</p>
+              </div>
+
+              <div class="general-card-footer">
+                <a href="tel:+919895212801" class="card-action-link">Call studio &rarr;</a>
+                <button type="button" class="copy-chip" data-copy="+91 98952 12801" aria-label="Copy mobile phone number">Copy</button>
+              </div>
+            </article>
+
+            <!-- Email Card -->
+            <article class="general-card">
+              <div class="general-card-body">
+                <div class="general-card-head">
+                  <span class="general-card-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg>
+                  </span>
+                  <span class="general-card-label">Email</span>
+                </div>
+                <a href="mailto:blazopets2019@gmail.com" class="general-primary-link" id="studio-email-text">blazopets2019@gmail.com</a>
+                <p class="general-note">Share vaccination records, coat notes, or product questions.</p>
+              </div>
+
+              <div class="general-card-footer">
+                <a href="mailto:blazopets2019@gmail.com" class="card-action-link">Email us &rarr;</a>
+                <button type="button" class="copy-chip" data-copy="blazopets2019@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dedicated Owner WhatsApp & Studio Location Map Section -->
+      <div id="whatsapp-owner" class="owner-whatsapp-section" aria-label="WhatsApp and Studio Location">
+        <div class="studio-wrap">
+          <div class="owner-wa-shell">
+            <div class="owner-wa-main">
+              <a
+                id="direct-owner-wa-link"
+                href="https://wa.me/919895212801?text=Hi%20BLAZO%20PETS!%20I%20would%20like%20to%20speak%20directly%20with%20the%20owner."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-whatsapp-owner"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8.01 12.27C8.14 12.44 9.76 14.94 12.25 16.01C14.34 16.91 14.77 16.73 15.22 16.69C15.68 16.65 16.69 16.09 16.9 15.51C17.1 14.93 17.1 14.43 17.04 14.33C16.97 14.23 16.81 14.17 16.56 14.04C16.31 13.92 15.09 13.31 14.87 13.23C14.64 13.15 14.48 13.11 14.31 13.36C14.15 13.61 13.67 14.17 13.53 14.33C13.38 14.5 13.24 14.52 12.99 14.4C12.74 14.27 11.94 14.01 11 13.17C10.26 12.51 9.77 11.7 9.62 11.45C9.48 11.2 9.61 11.07 9.73 10.95C9.84 10.84 9.98 10.66 10.1 10.51C10.23 10.37 10.27 10.26 10.35 10.1C10.43 9.93 10.39 9.79 10.33 9.66C10.27 9.54 9.77 8.32 9.56 7.82C9.36 7.34 9.16 7.35 9.01 7.34C8.86 7.33 8.7 7.33 8.53 7.33Z"/>
+                </svg>
+                <span>Open Owner's WhatsApp</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+
+              <!-- Interactive Google Map + Click-to-View Location + Get Directions -->
+              <div class="owner-map-card">
+                <div class="owner-map-viewport">
+                  <iframe
+                    id="studio-map-iframe"
+                    title="BLAZO PETS Studio Location Map — Kothamangalam, Kerala"
+                    src="https://maps.google.com/maps?q=Blazopets%2C+Mayura+Tower%2C+College+Junction%2C+Kothamangalam%2C+Kerala+686691&z=16&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                  <a
+                    id="map-view-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Blazopets%2C%20Mayura%20Tower%2C%20College%20Junction%2C%20Kothamangalam%2C%20Kerala%20686691"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="owner-map-click"
+                    aria-label="Open BLAZO PETS Kothamangalam location in Google Maps"
+                  >
+                    <span class="map-view-pill">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                      </svg>
+                      <span>View Location</span>
+                    </span>
+                  </a>
+                </div>
+
+                <div class="owner-map-bar">
+                  <span class="map-bar-label" id="studio-map-label">BLAZO PETS &middot; College Junction, Kothamangalam</span>
+                  <a
+                    id="map-directions-link"
+                    href="https://www.google.com/maps/dir/?api=1&destination=Blazopets%2C%20Mayura%20Tower%2C%20College%20Junction%2C%20Kothamangalam%2C%20Kerala%20686691"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-map-directions"
+                  >
+                    <span>Get Directions</span>
+                    <span aria-hidden="true">&nearr;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Pre-filled WhatsApp Message Builder -->
+            <div class="owner-wa-composer">
+              <h3>Start with a pre-filled note</h3>
+              <p>Select a topic or customize your message before opening the owner's chat.</p>
+
+              <div class="wa-topic-group" role="group" aria-label="Choose a WhatsApp message topic">
+                <button
+                  type="button"
+                  class="wa-topic-chip is-active"
+                  data-message="Hi BLAZO PETS! I'd like to check grooming availability with the owner."
+                >
+                  Grooming Slot
+                </button>
+                <button
+                  type="button"
+                  class="wa-topic-chip"
+                  data-message="Hi BLAZO PETS! My pet has sensitive skin/coat and I'd love the owner's advice."
+                >
+                  Sensitive Coat Advice
+                </button>
+                <button
+                  type="button"
+                  class="wa-topic-chip"
+                  data-message="Hi BLAZO PETS! I want to ask the owner about botanical shampoos & care products."
+                >
+                  Product Inquiry
+                </button>
+                <button
+                  type="button"
+                  class="wa-topic-chip"
+                  data-message="Hi BLAZO PETS! Bringing a puppy/kitten for their first session—can we chat?"
+                >
+                  First Puppy Visit
+                </button>
+              </div>
+
+              <div class="wa-custom-field">
+                <label for="wa-custom-text">Message preview (editable)</label>
+                <textarea id="wa-custom-text" rows="3">Hi BLAZO PETS! I'd like to check grooming availability with the owner.</textarea>
+              </div>
+
+              <a
+                id="composer-wa-send"
+                href="https://wa.me/919895212801?text=Hi%20BLAZO%20PETS!%20I%27d%20like%20to%20check%20grooming%20availability%20with%20the%20owner."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="studio-btn studio-btn-primary btn-wa-composer-send"
+              >
+                <span>Send Message on WhatsApp</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Studio Footer -->
+  <footer class="studio-footer" id="site-footer">
+    <div class="studio-wrap studio-footer-inner">
+      <div class="studio-footer-brand">
+        <a href="#home" class="hero-brand-lockup" aria-label="BLAZO PETS Home">
+          <svg class="hero-emblem-svg" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M47 64.5C39.5 69.5 28.5 70 20 64.8C10.5 59 6.5 47.5 8.2 35.8C9.8 24.5 16.8 15.8 27.5 12.8C22 16.8 17.5 23.2 15.8 31.2C13.8 40.8 16.5 51.2 23.5 58.2C30.2 64.8 39.5 66.2 47 64.5Z" fill="currentColor"/>
+            <path d="M16 25C22 18 31 14.5 41 16.5M21 19C26 12.5 33.5 10 40 11.2M13 32C17.5 25.5 24.5 21.5 32.5 21" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+            <ellipse cx="14" cy="18" rx="3.4" ry="1.7" transform="rotate(-35 14 18)" fill="currentColor"/>
+            <ellipse cx="21" cy="11.5" rx="3.6" ry="1.8" transform="rotate(-25 21 11.5)" fill="currentColor"/>
+            <ellipse cx="29.5" cy="8.2" rx="3.8" ry="1.8" transform="rotate(-10 29.5 8.2)" fill="currentColor"/>
+            <ellipse cx="38.5" cy="8.8" rx="3.6" ry="1.7" transform="rotate(12 38.5 8.8)" fill="currentColor"/>
+            <ellipse cx="46.5" cy="12.5" rx="3.5" ry="1.7" transform="rotate(28 46.5 12.5)" fill="currentColor"/>
+            <ellipse cx="52.5" cy="18.2" rx="3.4" ry="1.6" transform="rotate(40 52.5 18.2)" fill="currentColor"/>
+            <ellipse cx="44" cy="18.5" rx="3.3" ry="1.6" transform="rotate(20 44 18.5)" fill="currentColor"/>
+            <ellipse cx="34.5" cy="14.5" rx="3.4" ry="1.6" transform="rotate(5 34.5 14.5)" fill="currentColor"/>
+            <ellipse cx="9.5" cy="24.5" rx="3.2" ry="1.5" transform="rotate(-48 9.5 24.5)" fill="currentColor"/>
+            <path d="M21 37.5L35.5 26.5L51.5 36.8L48.2 40.5L35.8 32.8L22.8 43.2L21 37.5Z" fill="currentColor"/>
+            <path d="M23.5 62.5C23.5 56.5 26.5 51.8 30.2 49.2C30.5 46.2 31.8 43.2 34.5 42.5C36.8 42 38.8 43.2 39.5 44.8L42.2 45.6C42.6 46.8 41.6 48.2 39.8 48.5C38.5 48.8 37.6 50.2 37.8 52.5L38.4 64.5L23.5 62.5Z" fill="currentColor"/>
+            <path d="M40.8 64.5L41.4 55.8C41.6 53.5 42.8 52 44.2 51.5L44.4 48.2L46.4 50.2C47.2 50 48 50 48.8 50.2L50.8 48.2L51 51.5C52.2 52.2 53 54 53 56.5L52.6 63.8L40.8 64.5Z" fill="currentColor"/>
+          </svg>
+          <span class="hero-wordmark-text">BLAZO PETS</span>
+        </a>
+        <p class="studio-footer-tagline">Gentle one-on-one grooming &amp; botanical coat care.</p>
+      </div>
+
+      <ul class="studio-footer-nav" aria-label="Footer navigation">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#service">Service</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="studio-footer-direct">
+        <a href="tel:+919895212801">+91 98952 12801</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="mailto:blazopets2019@gmail.com">blazopets2019@gmail.com</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://wa.me/919895212801" target="_blank" rel="noopener noreferrer">Owner WhatsApp &nearr;</a>
+      </div>
+    </div>
+
+    <div class="studio-wrap studio-footer-bottom">
+      <p>&copy; 2026 BLAZO PETS. All rights reserved.</p>
+      <a href="#home" class="studio-footer-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Expanded Bento Service Sheet Modal -->
+  <div class="bento-scrim" id="scrim"></div>
+  <div class="bento-sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-service sheet-title" hidden>
+    <button class="bento-sheet-close" id="close" type="button" aria-label="Close"></button>
+    <div class="inner" id="inner"></div>
+  </div>
+
+  <!-- Services & products content: edit products.js (guide at the top of that file) -->
+  <script src="featured.js?v=20261128r"></script>
+  <script src="products.js?v=20261128r"></script>
+  <script>
+    /* ========================================================================
+       1. Smooth Sliding Pill Navigation & Continuous Scroll Spy
+       ======================================================================== */
+    (function () {
+      const header = document.getElementById('site-header');
+      const navWrap = document.getElementById('site-nav-wrap');
+      const pill = document.getElementById('nav-pill');
+      const navLinks = Array.from(document.querySelectorAll('#main-nav-list a[data-section]'));
+      const sectionIds = ['home', 'service', 'about', 'contact'];
+      const sections = sectionIds.map(function (id) { return document.getElementById(id); });
+
+      let activeSectionId = 'home';
+      let lockedTargetId = null;
+      let lockTimer = null;
+
+      function movePillToLink(link, immediate) {
+        if (!link || !pill || !navWrap) return;
+        const wrapRect = navWrap.getBoundingClientRect();
+        const linkRect = link.getBoundingClientRect();
+        const x = linkRect.left - wrapRect.left;
+        const y = linkRect.top - wrapRect.top;
+
+        if (immediate) {
+          pill.classList.add('no-anim');
+        } else {
+          pill.classList.remove('no-anim');
+        }
+
+        pill.style.width = linkRect.width + 'px';
+        pill.style.height = linkRect.height + 'px';
+        pill.style.transform = 'translate3d(' + x.toFixed(2) + 'px, ' + y.toFixed(2) + 'px, 0)';
+
+        if (immediate) {
+          // Force reflow before re-enabling smooth transition
+          void pill.offsetWidth;
+          pill.classList.remove('no-anim');
+        }
+      }
+
+      function setActiveSection(id, immediate) {
+        if (!id) return;
+        activeSectionId = id;
+        let targetLink = null;
+        navLinks.forEach(function (link) {
+          const isMatch = link.getAttribute('data-section') === id;
+          link.classList.toggle('is-active', isMatch);
+          if (isMatch) {
+            link.setAttribute('aria-current', 'location');
+            targetLink = link;
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+        if (targetLink) {
+          movePillToLink(targetLink, Boolean(immediate));
+        }
+      }
+
+      const brandLockup = header.querySelector('.hero-brand-lockup');
+      const darkHeaderBands = [
+        document.getElementById('home'),
+        document.querySelector('.about-banner'),
+        document.querySelector('.contact-studio-hero'),
+        document.querySelector('.owner-wa-shell'),
+        document.getElementById('site-footer')
+      ].filter(Boolean);
+
+      function isPointOverDarkBand(x, y) {
+        for (let i = 0; i < darkHeaderBands.length; i++) {
+          const r = darkHeaderBands[i].getBoundingClientRect();
+          if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function updateHeaderSurfaceTheme() {
+        if (brandLockup) {
+          const br = brandLockup.getBoundingClientRect();
+          const bx = (br.left + br.right) * 0.5;
+          const by = (br.top + br.bottom) * 0.5;
+          brandLockup.classList.toggle('on-light', !isPointOverDarkBand(bx, by));
+        }
+        if (navWrap) {
+          const nr = navWrap.getBoundingClientRect();
+          const nx = (nr.left + nr.right) * 0.5;
+          const ny = (nr.top + nr.bottom) * 0.5;
+          navWrap.classList.toggle('on-light', !isPointOverDarkBand(nx, ny));
+        }
+      }
+
+      function syncOnScroll() {
+        const homeEl = sections[0];
+        const heroBottom = homeEl ? homeEl.offsetHeight : window.innerHeight;
+        if (window.scrollY > heroBottom - 88) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+
+        updateHeaderSurfaceTheme();
+
+        if (lockedTargetId) return;
+
+        // Determine active section smoothly based on viewport focus line (35% from top)
+        const probeY = window.scrollY + window.innerHeight * 0.35;
+        const nearPageBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+
+        let chosen = 'home';
+        if (nearPageBottom) {
+          chosen = 'contact';
+        } else {
+          for (let i = 0; i < sections.length; i++) {
+            const sec = sections[i];
+            if (sec && probeY >= sec.offsetTop) {
+              chosen = sectionIds[i];
+            }
+          }
+        }
+
+        if (chosen !== activeSectionId) {
+          setActiveSection(chosen, false);
+        }
+      }
+
+      // Smooth direct pill glide when clicking nav links (no intermediate stutter)
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function (ev) {
+          const targetId = link.getAttribute('data-section');
+          const targetEl = document.getElementById(targetId);
+          if (!targetEl) return;
+          ev.preventDefault();
+
+          lockedTargetId = targetId;
+          setActiveSection(targetId, false);
+
+          clearTimeout(lockTimer);
+          lockTimer = setTimeout(function () {
+            lockedTargetId = null;
+            syncOnScroll();
+          }, 820);
+
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (history.replaceState) {
+            history.replaceState(null, '', '#' + targetId);
+          }
+        });
+      });
+
+      window.addEventListener('scroll', syncOnScroll, { passive: true });
+      window.addEventListener('resize', function () {
+        const activeLink = document.querySelector('#main-nav-list a.is-active');
+        movePillToLink(activeLink, true);
+        updateHeaderSurfaceTheme();
+      });
+
+      // Initialize pill position immediately & re-measure once web fonts settle
+      const initialHash = window.location.hash.replace('#', '');
+      const startId = sectionIds.indexOf(initialHash) !== -1 ? initialHash : 'home';
+      setActiveSection(startId, true);
+      syncOnScroll();
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () {
+          const activeLink = document.querySelector('#main-nav-list a.is-active');
+          movePillToLink(activeLink, true);
+        });
+      }
+    })();
+
+    /* ========================================================================
+       2. Hero Video Walking Intro -> Seamless Sitting Loop
+       ======================================================================== */
+    (function () {
+      const intro = document.getElementById('dog-intro');
+      const loopVid = document.getElementById('dog-loop');
+      let loopStarted = false;
+
+      loopVid.load();
+
+      function startLoopPlayback() {
+        if (loopStarted) return;
+        loopStarted = true;
+        loopVid.currentTime = 0;
+        const p = loopVid.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(function () {});
+        }
+      }
+
+      intro.addEventListener('timeupdate', function () {
+        if (!loopStarted && intro.duration && intro.duration - intro.currentTime <= 0.08) {
+          startLoopPlayback();
+        }
+      });
+
+      intro.addEventListener('ended', function () {
+        startLoopPlayback();
+        intro.classList.add('is-hidden');
+      });
+    })();
+
+    /* ========================================================================
+       3. Services Bento Grid & Expanded FLIP Sheet with Product Browser
+       Content lives in products.js (window.BLAZO_SERVICES). Do not edit
+       services here; this block only reads and displays that list.
+       ======================================================================== */
+    (function () {
+      const WHATSAPP_NUMBER = '919895212801'; // country code + number, digits only
+
+      /* ---- Read products.js defensively: bad or missing fields fall back ---- */
+      const str = function (v, fallback) {
+        return (typeof v === 'string' && v.trim()) ? v.trim() : (fallback || '');
+      };
+      // Only allow relative paths (assets/...) or http(s) URLs as photo sources.
+      const safePath = function (v) {
+        const p = str(v);
+        if (!p) return '';
+        if (/^https?:\/\//i.test(p)) return p;
+        if (/^[a-z][a-z0-9+.-]*:/i.test(p) || p.indexOf('//') === 0) return '';
+        return p;
+      };
+      const strList = function (v) {
+        return Array.isArray(v) ? v.map(function (x) { return str(x); }).filter(Boolean).slice(0, 12) : [];
+      };
+
+      function normalizeProduct(p, svc, n) {
+        if (!p || typeof p !== 'object') return null;
+        return {
+          name: str(p.name, svc.name + ' ' + (n + 1)),
+          photo: safePath(p.photo),
+          photoAlt: str(p.photoAlt, str(p.name, svc.name)),
+          photoPosition: str(p.photoPosition, 'center'),
+          photoFit: (p.photoFit === 'contain' || p.photoFit === 'packshot') ? p.photoFit : 'cover',
+          description: str(p.description),
+          price: str(p.price, ''),          // empty or missing = no price chip
+          tag: str(p.tag, svc.tag),
+          includes: strList(p.includes)
+        };
+      }
+
+      function normalizeServices(list) {
+        if (!Array.isArray(list)) {
+          console.warn('BLAZO PETS: products.js did not load or has a typo; no services shown.');
+          return [];
+        }
+        return list.map(function (s, i) {
+          if (!s || typeof s !== 'object') {
+            console.warn('BLAZO PETS: service #' + (i + 1) + ' in products.js is not valid and was skipped.');
+            return null;
+          }
+          const svc = {
+            name: str(s.name, 'Service ' + (i + 1)),
+            tag: str(s.tag),
+            img: safePath(s.cardPhoto),
+            cardImg: safePath(s.cardPhotoWide),
+            alt: str(s.cardPhotoAlt),
+            pos: str(s.cardPhotoPosition, 'center'),
+            color: str(s.cardColor, '#e5dfcf'),
+            dark: s.darkCard === true,
+            scrim: (s.textShade === 'top' || s.textShade === 'left') ? s.textShade : '',
+            fit: s.cardFit === 'cat-stage' ? 'cat-stage' : ''
+          };
+          const raw = Array.isArray(s.products) ? s.products : [];
+          svc.products = raw.map(function (p, n) { return normalizeProduct(p, svc, n); }).filter(Boolean);
+          if (!svc.products.length) {
+            // A service with no products still opens: one placeholder entry.
+            svc.products = [normalizeProduct({ name: svc.name, photo: s.cardPhoto }, svc, 0)];
+          }
+          return svc;
+        }).filter(Boolean);
+      }
+
+      const SERVICES = normalizeServices(window.BLAZO_SERVICES);
+
+      const el = function (tag, cls, txt) {
+        const n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (txt != null) n.textContent = txt; // textContent: never parsed as HTML
+        return n;
+      };
+      const $ = function (id) { return document.getElementById(id); };
+      const siteMain = $('site-main');
+      const siteHeader = $('site-header');
+      const siteFooter = $('site-footer');
+      const serviceSection = $('service');
+      const grid = $('grid');
+      const scrim = $('scrim');
+      const sheet = $('sheet');
+      const inner = $('inner');
+      const closeBtn = $('close');
+      const root = document.documentElement;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const dur = function (ms) { return reduce.matches ? 0 : ms; };
+      const EASE = 'cubic-bezier(.22,1,.36,1)';
+
+      function placeholder() {
+        return el('span', 'bento-ph', 'Photo coming soon');
+      }
+
+      // Card art (grid tiles)
+      function cardArt(s) {
+        const a = el('span', 'art');
+        if (!s.img) {
+          a.append(placeholder());
+          return a;
+        }
+        a.classList.add('has-img');
+        if (s.fit) a.dataset.fit = s.fit;
+        const im = el('img');
+        im.alt = s.alt;
+        im.loading = 'eager';
+        im.decoding = 'async';
+        im.style.objectPosition = s.pos;
+        im.addEventListener('error', function () {
+          a.classList.remove('has-img');
+          a.replaceChildren(placeholder());
+        });
+        if (s.cardImg) {
+          const pic = el('picture');
+          const srcMobile = el('source');
+          srcMobile.media = '(max-width: 599px)';
+          srcMobile.srcset = s.img;
+          im.src = s.cardImg;
+          pic.append(srcMobile, im);
+          a.append(pic);
+        } else {
+          im.src = s.img;
+          a.append(im);
+        }
+        return a;
+      }
+
+      // Product photo (left side of the popup)
+      function fillProductArt(a, p) {
+        a.replaceChildren();
+        a.classList.toggle('has-img', Boolean(p.photo));
+        a.classList.toggle('is-empty', !p.photo);
+        if (p.photoFit !== 'cover') a.dataset.fit = p.photoFit;
+        else delete a.dataset.fit;
+        if (!p.photo) {
+          a.append(placeholder());
+          return;
+        }
+        const im = el('img');
+        im.alt = p.photoAlt;
+        im.decoding = 'async';
+        im.style.objectPosition = p.photoPosition;
+        im.addEventListener('error', function () {
+          a.classList.remove('has-img');
+          a.classList.add('is-empty');
+          a.replaceChildren(placeholder());
+        });
+        im.src = p.photo;
+        a.append(im);
+      }
+
+      if ('IntersectionObserver' in window && serviceSection) {
+        const obs = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                serviceSection.classList.add('in-view');
+                obs.disconnect();
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        obs.observe(serviceSection);
+      } else if (serviceSection) {
+        serviceSection.classList.add('in-view');
+      }
+
+      // The signature 5-card bento layout is used when there are exactly 5
+      // services; any other count switches to an even grid that fills its rows.
+      if (SERVICES.length !== 5) grid.classList.add('is-auto');
+      if (!SERVICES.length) {
+        const li = el('li', 'bento-empty');
+        li.append(el('p', 'bento-hint', 'Services are being updated. Please check back soon.'));
+        grid.append(li);
+      }
+
+      SERVICES.forEach(function (s, i) {
+        const li = el('li');
+        const b = el('button', 'bento-card');
+        b.type = 'button';
+        b.style.setProperty('--art-bg', s.color);
+        b.style.setProperty('--i', i);
+        if (s.dark) b.style.setProperty('--fg', '#ffffff');
+        if (s.scrim) b.dataset.scrim = s.scrim;
+        b.setAttribute('aria-haspopup', 'dialog');
+        const t = el('span', 't');
+        t.append(el('span', 'name', s.name));
+        const plus = el('span', 'plus');
+        plus.setAttribute('aria-hidden', 'true');
+        b.append(cardArt(s), t, plus);
+        b.addEventListener('click', function () { openSheet(i, b); });
+        li.append(b);
+        grid.append(li);
+      });
+
+      let current = null; // { card, service, index, ui }
+      let busy = false;
+
+      function target() {
+        const vw = root.clientWidth;
+        const vh = window.innerHeight;
+        if (vw < 700) {
+          const m = 10;
+          return { left: m, top: m, width: vw - 2 * m, height: vh - 2 * m, radius: 8 };
+        }
+        const w = Math.min(1000, vw - 48);
+        const h = Math.min(620, vh - 48);
+        return { left: (vw - w) / 2, top: (vh - h) / 2, width: w, height: h, radius: 10 };
+      }
+
+      function place(t) {
+        Object.assign(sheet.style, {
+          left: t.left + 'px',
+          top: t.top + 'px',
+          width: t.width + 'px',
+          height: t.height + 'px',
+          borderRadius: t.radius + 'px'
+        });
+        inner.style.width = t.width + 'px';
+        inner.style.height = t.height + 'px';
+      }
+
+      const frame = function (r, radius) {
+        return {
+          left: r.left + 'px',
+          top: r.top + 'px',
+          width: r.width + 'px',
+          height: r.height + 'px',
+          borderRadius: radius
+        };
+      };
+
+      function navButton(cls, label) {
+        const b = el('button', 's-nav-btn ' + cls);
+        b.type = 'button';
+        b.setAttribute('aria-label', label);
+        return b;
+      }
+
+      // Builds the popup skeleton once per open; product changes only update it.
+      function buildSheet(s) {
+        inner.replaceChildren();
+        const ui = {};
+        ui.art = el('div', 's-art');
+        const body = el('div', 's-body');
+        ui.service = el('p', 's-eyebrow', s.name);
+        ui.service.id = 'sheet-service';
+        ui.detail = el('div', 's-detail');
+        ui.title = el('h2');
+        ui.title.id = 'sheet-title';
+        ui.chips = el('ul', 'chips');
+        ui.lead = el('p', 'lead');
+        ui.incl = el('ul', 'incl');
+        ui.detail.append(ui.title, ui.chips, ui.lead, ui.incl);
+
+        const foot = el('div', 's-foot');
+        ui.cta = el('a', 'cta', 'Ask about this on WhatsApp');
+        ui.cta.target = '_blank';
+        ui.cta.rel = 'noopener noreferrer';
+        foot.append(ui.cta);
+
+        const many = s.products.length > 1;
+        if (many) {
+          const nav = el('div', 's-nav');
+          nav.setAttribute('role', 'group');
+          nav.setAttribute('aria-label', 'Browse ' + s.name + ' products');
+          ui.prev = navButton('is-prev', 'Previous product');
+          ui.next = navButton('is-next', 'Next product');
+          ui.count = el('span', 's-count');
+          ui.count.setAttribute('aria-hidden', 'true');
+          ui.prev.addEventListener('click', function () { step(-1); });
+          ui.next.addEventListener('click', function () { step(1); });
+          nav.append(ui.prev, ui.count, ui.next);
+          foot.append(nav);
+          // Screen readers hear "Product 2 of 3: Puppy Formula" after each change.
+          ui.live = el('p', 'blazo-sr-only');
+          ui.live.setAttribute('aria-live', 'polite');
+          body.append(ui.live);
+        }
+        sheet.classList.toggle('has-many', many);
+
+        body.prepend(ui.service, ui.detail, foot);
+        inner.append(ui.art, body);
+        return ui;
+      }
+
+      function showProduct(dir, announce) {
+        const s = current.service;
+        const p = s.products[current.index];
+        const ui = current.ui;
+        fillProductArt(ui.art, p);
+        ui.title.textContent = p.name;
+        ui.chips.replaceChildren();
+        [p.price, p.tag].filter(Boolean).forEach(function (t) { ui.chips.append(el('li', null, t)); });
+        ui.lead.textContent = p.description;
+        ui.lead.hidden = !p.description;
+        ui.incl.replaceChildren();
+        p.includes.forEach(function (t) { ui.incl.append(el('li', null, t)); });
+        ui.incl.hidden = !p.includes.length;
+        const num = String(WHATSAPP_NUMBER).replace(/\D/g, '');
+        const msg = 'I would like to know more about this product: ' + p.name;
+        ui.cta.href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
+        ui.cta.setAttribute('aria-label', 'Ask about ' + p.name + ' on WhatsApp (opens in a new tab)');
+        if (ui.count) {
+          const pos = (current.index + 1) + ' / ' + s.products.length;
+          ui.count.textContent = pos;
+          if (announce) ui.live.textContent = 'Product ' + (current.index + 1) + ' of ' + s.products.length + ': ' + p.name;
+        }
+        ui.detail.parentNode.scrollTop = 0;
+        inner.scrollTop = 0;
+        if (dir) {
+          const shift = (dir > 0 ? 28 : -28) + 'px';
+          const opts = { duration: dur(340), easing: EASE };
+          [ui.art, ui.detail].forEach(function (node) {
+            node.getAnimations().forEach(function (x) { x.cancel(); });
+            node.animate([{ opacity: 0, transform: 'translateX(' + shift + ')' }, { opacity: 1, transform: 'none' }], opts);
+          });
+        }
+      }
+
+      // Wrap-around: after the last product comes the first again.
+      function step(dir) {
+        if (!current || busy) return;
+        const n = current.service.products.length;
+        if (n < 2) return;
+        current.index = (current.index + dir + n) % n;
+        showProduct(dir, true);
+      }
+
+      function openSheet(i, card) {
+        if (busy || current) return;
+        const s = SERVICES[i];
+        if (!s) return;
+        busy = true;
+        current = { card: card, service: s, index: 0, ui: null };
+        current.ui = buildSheet(s);
+        showProduct(0, false);
+        sheet.style.setProperty('--art-bg', s.color);
+        const from = card.getBoundingClientRect();
+        const to = target();
+        const fromRadius = getComputedStyle(card).borderRadius;
+        sheet.hidden = false;
+        place(to);
+        scrim.classList.add('on');
+        root.style.overflow = 'hidden';
+        siteMain.inert = true;
+        siteHeader.inert = true;
+        siteFooter.inert = true;
+        card.style.visibility = 'hidden';
+        const a = sheet.animate([frame(from, fromRadius), frame(to, to.radius + 'px')], { duration: dur(560), easing: EASE });
+        inner.animate([{ opacity: 0 }, { opacity: 1 }], { duration: dur(260), delay: dur(240), easing: 'ease-out', fill: 'backwards' });
+        closeBtn.focus({ preventScroll: true });
+        a.finished.then(function () { busy = false; }, function () { busy = false; });
+      }
+
+      function closeSheet() {
+        if (busy || !current) return;
+        busy = true;
+        const card = current.card;
+        const from = sheet.getBoundingClientRect();
+        const fromRadius = getComputedStyle(sheet).borderRadius;
+        const to = card.getBoundingClientRect();
+        const toRadius = getComputedStyle(card).borderRadius;
+        scrim.classList.remove('on');
+        inner.animate([{ opacity: 1 }, { opacity: 0 }], { duration: dur(140), fill: 'forwards' });
+        const a = sheet.animate([frame(from, fromRadius), frame(to, toRadius)], { duration: dur(460), easing: EASE, fill: 'forwards' });
+        const done = function () {
+          sheet.getAnimations().forEach(function (x) { x.cancel(); });
+          inner.getAnimations().forEach(function (x) { x.cancel(); });
+          sheet.hidden = true;
+          card.style.visibility = '';
+          siteMain.inert = false;
+          siteHeader.inert = false;
+          siteFooter.inert = false;
+          root.style.overflow = '';
+          current = null;
+          busy = false;
+          card.focus({ preventScroll: true });
+        };
+        a.finished.then(done, done);
+      }
+
+      // Keep Tab focus inside the open popup.
+      function trapFocus(e) {
+        const items = Array.from(sheet.querySelectorAll('button, a[href]')).filter(function (n) { return !n.hidden; });
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+
+      closeBtn.addEventListener('click', closeSheet);
+      scrim.addEventListener('click', closeSheet);
+      document.addEventListener('keydown', function (e) {
+        if (!current) return;
+        if (e.key === 'Escape') closeSheet();
+        else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+        else if (e.key === 'Tab') trapFocus(e);
+      });
+
+      // Touch swipe (phones/tablets): a mostly-horizontal swipe of 50px or more.
+      let touchX = null;
+      let touchY = 0;
+      sheet.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) { touchX = null; return; }
+        touchX = e.touches[0].clientX;
+        touchY = e.touches[0].clientY;
+      }, { passive: true });
+      sheet.addEventListener('touchend', function (e) {
+        if (touchX === null) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - touchX;
+        const dy = t.clientY - touchY;
+        touchX = null;
+        if (Math.abs(dx) >= 50 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
+      }, { passive: true });
+
+      window.addEventListener('resize', function () { if (current && !busy) place(target()); });
+    })();
+
+    /* ========================================================================
+       3b. About: Happy Customer review cards (hover, click/tap, keyboard)
+       ======================================================================== */
+    (function () {
+      const toggles = Array.from(document.querySelectorAll('.review-toggle'));
+      if (!toggles.length) return;
+      function setOpen(btn, open) {
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.closest('.review-card').classList.toggle('is-open', open);
+      }
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const willOpen = btn.getAttribute('aria-expanded') !== 'true';
+          toggles.forEach(function (b) { if (b !== btn) setOpen(b, false); });
+          setOpen(btn, willOpen);
+        });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        toggles.forEach(function (b) {
+          if (b.getAttribute('aria-expanded') === 'true') {
+            setOpen(b, false);
+            if (b.closest('.review-card').contains(document.activeElement)) b.focus();
+          }
+        });
+      });
+    })();
+
+    /* ========================================================================
+       4. Contact WhatsApp Composer, Google Maps Location & One-Click Copy Chips
+       ======================================================================== */
+    (function () {
+      const OWNER_WHATSAPP_DIGITS = '919895212801';
+      const cfg = window.BLAZO_CONFIG || {};
+      const STUDIO_MAP_QUERY = cfg.mapQuery || 'Blazopets, Mayura Tower, College Junction, Kothamangalam, Kerala 686691';
+      const STUDIO_MAP_LABEL = cfg.mapLabel || 'BLAZO PETS · College Junction, Kothamangalam';
+
+      const mapIframe = document.getElementById('studio-map-iframe');
+      const mapViewLink = document.getElementById('map-view-link');
+      const mapDirLink = document.getElementById('map-directions-link');
+      const mapLabelEl = document.getElementById('studio-map-label');
+      if (mapLabelEl) {
+        mapLabelEl.textContent = STUDIO_MAP_LABEL;
+      }
+      if (mapIframe && mapViewLink && mapDirLink) {
+        const encodedQuery = encodeURIComponent(STUDIO_MAP_QUERY);
+        mapIframe.src = 'https://maps.google.com/maps?q=' + encodedQuery + '&z=16&output=embed';
+        mapViewLink.href = 'https://www.google.com/maps/search/?api=1&query=' + encodedQuery;
+        mapDirLink.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodedQuery;
+      }
+
+      const topicChips = document.querySelectorAll('.wa-topic-chip');
+      const customTextarea = document.getElementById('wa-custom-text');
+      const composerSendLink = document.getElementById('composer-wa-send');
+
+      function updateComposerHref() {
+        const msg = customTextarea.value.trim() || 'Hi BLAZO PETS! I would like to connect with the owner.';
+        composerSendLink.href = 'https://wa.me/' + OWNER_WHATSAPP_DIGITS + '?text=' + encodeURIComponent(msg);
+      }
+
+      topicChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          topicChips.forEach(function (c) { c.classList.remove('is-active'); });
+          chip.classList.add('is-active');
+          customTextarea.value = chip.getAttribute('data-message') || '';
+          updateComposerHref();
+        });
+      });
+
+      customTextarea.addEventListener('input', updateComposerHref);
+      updateComposerHref();
+
+      document.querySelectorAll('.copy-chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const val = btn.getAttribute('data-copy');
+          if (!val || !navigator.clipboard) return;
+          navigator.clipboard.writeText(val).then(function () {
+            const original = btn.textContent;
+            btn.textContent = 'Copied!';
+            btn.classList.add('is-copied');
+            setTimeout(function () {
+              btn.textContent = original;
+              btn.classList.remove('is-copied');
+            }, 1800);
+          });
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    /* ========================================================================
+       Featuring Dibaq Sense carousel (data: featured.js)
+       The card stays still; bags slide on one line. The active bag sits on
+       the card, neighbours are smaller and faded. Wrap-around, arrows, keys,
+       swipe/drag, click a side bag, dots (one per real product).
+       Auto-scroll: one step every AUTO_MS with 2+ products. It keeps running
+       under the mouse; it only waits while a finger is on the bags, while the
+       tab is hidden or the section is off screen. Any manual move restarts
+       the countdown. Off for prefers-reduced-motion.
+       ======================================================================== */
+    (function () {
+      var root = document.getElementById('feat-carousel');
+      var data = window.BLAZO_FEATURED;
+      if (!root) return;
+      if (!data || !Array.isArray(data.products) || !data.products.length) {
+        console.warn('BLAZO PETS: featured.js missing or empty; featured carousel hidden.');
+        return;
+      }
+
+      var WA_NUMBER = '919895212801';
+      var MIN_SLOTS = 7;                       // 5 visible + 1 hidden each side
+      var AUTO_MS = 3500;                      // auto-scroll: time each bag stays in the centre
+      var TOUCH_RESUME_MS = 3000;              // after a touch, wait this long before moving again
+      var LOOKS = [                            // per distance from centre
+        { s: 1,    o: 1 },
+        { s: 0.62, o: 0.55 },
+        { s: 0.44, o: 0.28 },
+        { s: 0.32, o: 0 }
+      ];
+
+      function str(v, fallback) { return typeof v === 'string' && v.trim() ? v.trim() : fallback; }
+      function safePath(p) { return typeof p === 'string' && /^(assets\/|https?:\/\/)[^"'<>\s]+$/i.test(p.trim()) ? p.trim() : ''; }
+
+      var brand = str(data.brand, 'Dibaq Sense');
+      var products = data.products.filter(function (p) { return p && typeof p === 'object'; }).map(function (p) {
+        return {
+          name: str(p.name, 'Product'),
+          descriptor: str(p.descriptor, ''),
+          photo: safePath(p.photo),
+          photoAlt: str(p.photoAlt, ''),
+          w: Number(p.photoWidth) > 0 ? Number(p.photoWidth) : 440,
+          h: Number(p.photoHeight) > 0 ? Number(p.photoHeight) : 800
+        };
+      });
+      if (!products.length) return;
+
+      var u = products.length;
+      var n = Math.ceil(MIN_SLOTS / u) * u;    // repeat whole list so neighbours never clash
+      var stage = document.getElementById('feat-stage');
+      var track = document.getElementById('feat-track');
+      var card = document.getElementById('feat-card');
+      var dotsEl = document.getElementById('feat-dots');
+      var status = document.getElementById('feat-status');
+      var elName = document.getElementById('feat-name');
+      var elDesc = document.getElementById('feat-desc');
+      var elBrand = document.getElementById('feat-brand');
+      var elWa = document.getElementById('feat-wa');
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      elBrand.textContent = brand;
+      root.hidden = false;
+
+      var slides = [];
+      for (var i = 0; i < n; i++) {
+        var p = products[i % u];
+        var li = document.createElement('li');
+        li.className = 'feat-slide';
+        li.dataset.index = String(i);
+        if (p.photo) {
+          var img = document.createElement('img');
+          img.src = p.photo;
+          img.alt = '';
+          img.width = p.w;
+          img.height = p.h;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          img.draggable = false;
+          img.addEventListener('error', function () { this.style.visibility = 'hidden'; });
+          li.appendChild(img);
+        }
+        track.appendChild(li);
+        slides.push({ el: li, off: null });
+      }
+
+      var dots = [];
+      if (u > 1) {
+        dotsEl.hidden = false;
+        products.forEach(function (p, k) {
+          var item = document.createElement('li');
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'feat-dot';
+          b.setAttribute('aria-label', 'Show ' + p.name);
+          b.addEventListener('click', function () { goToProduct(k); });
+          item.appendChild(b);
+          dotsEl.appendChild(item);
+          dots.push(b);
+        });
+      }
+
+      var active = 0;
+      var shownProduct = -1;
+      var swapTimer = null;
+
+      function offsetOf(i) {
+        var d = ((i - active) % n + n) % n;
+        return d > n / 2 ? d - n : d;
+      }
+
+      // Horizontal centre of each distance step, from the real rendered sizes
+      function positions() {
+        var bagW = slides[0].el.offsetWidth || 200;
+        var cardW = card.offsetWidth || 180;
+        var gap = Math.max(16, Math.min(88, stage.clientWidth * 0.06));
+        var xs = [0];
+        var edge = Math.max(cardW, bagW) / 2;  // right edge of the centre group
+        for (var k = 1; k < LOOKS.length; k++) {
+          var half = bagW * LOOKS[k].s / 2;
+          xs[k] = edge + gap + half;
+          edge = xs[k] + half;
+        }
+        return xs;
+      }
+
+      function layout(animate) {
+        var xs = positions();
+        slides.forEach(function (sl, i) {
+          var off = offsetOf(i);
+          var dist = Math.min(Math.abs(off), LOOKS.length - 1);
+          var look = LOOKS[dist];
+          var x = (off < 0 ? -1 : 1) * (Math.abs(off) < LOOKS.length ? xs[dist] : xs[LOOKS.length - 1]);
+          // A bag jumping across the hidden back of the loop must not fly over the stage
+          var jump = sl.off !== null && Math.abs(off - sl.off) > n / 2;
+          sl.el.classList.toggle('no-anim', !animate || jump);
+          sl.el.style.setProperty('--x', x.toFixed(1) + 'px');
+          sl.el.style.setProperty('--s', look.s);
+          sl.el.style.setProperty('--o', look.o);
+          sl.el.classList.toggle('is-active', off === 0);
+          sl.el.classList.toggle('is-hidden', look.o === 0);
+          sl.off = off;
+        });
+        if (!animate) {
+          void track.offsetWidth;              // flush, then re-enable transitions
+          slides.forEach(function (sl) { sl.el.classList.remove('no-anim'); });
+        }
+      }
+
+      function fillCard(p) {
+        elName.textContent = p.name;
+        elDesc.textContent = p.descriptor;
+        elDesc.hidden = !p.descriptor;
+        var msg = 'I would like to know more about this product: ' + brand + ' ' + p.name;
+        elWa.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+        elWa.setAttribute('aria-label', 'Ask about ' + brand + ' ' + p.name + ' on WhatsApp');
+      }
+
+      function updateCard(announce) {
+        var k = active % u;
+        dots.forEach(function (d, j) {
+          if (j === k) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
+        });
+        if (announce) {
+          status.textContent = brand + ' ' + products[k].name + (u > 1 ? ', product ' + (k + 1) + ' of ' + u : '');
+        }
+        if (k === shownProduct) return;
+        var first = shownProduct === -1;
+        shownProduct = k;
+        clearTimeout(swapTimer);
+        if (first || reduceMotion.matches) { fillCard(products[k]); card.classList.remove('is-swapping'); return; }
+        card.classList.add('is-swapping');
+        swapTimer = setTimeout(function () {
+          fillCard(products[k]);
+          card.classList.remove('is-swapping');
+        }, 180);
+      }
+
+      function go(step, auto) {
+        if (step) {
+          active = ((active + step) % n + n) % n;
+          layout(true);
+          updateCard(!auto);                   // auto steps are not announced (too chatty)
+        }
+        scheduleAuto();                        // any move restarts the countdown
+      }
+
+      /* ---- Auto-scroll ---------------------------------------------------- */
+      var autoTimer = 0, touchTimer = 0;
+      var touching = false, inView = true;
+
+      function canAuto() {
+        return u > 1 && !reduceMotion.matches && !touching && inView && !document.hidden;
+      }
+      function scheduleAuto() {
+        clearTimeout(autoTimer);
+        if (canAuto()) autoTimer = setTimeout(function () { go(1, true); }, AUTO_MS);
+      }
+
+      // A finger on the bags holds the carousel; it resumes shortly after lifting
+      stage.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'mouse') return;
+        touching = true; clearTimeout(touchTimer); scheduleAuto();
+      });
+      window.addEventListener('pointerup', function (e) {
+        if (!touching || e.pointerType === 'mouse') return;
+        clearTimeout(touchTimer);
+        touchTimer = setTimeout(function () { touching = false; scheduleAuto(); }, TOUCH_RESUME_MS);
+      });
+      window.addEventListener('pointercancel', function () {
+        if (!touching) return;
+        clearTimeout(touchTimer);
+        touchTimer = setTimeout(function () { touching = false; scheduleAuto(); }, TOUCH_RESUME_MS);
+      });
+      document.addEventListener('visibilitychange', scheduleAuto);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          inView = entries[entries.length - 1].isIntersecting;
+          scheduleAuto();
+        }, { threshold: 0.2 }).observe(stage);
+      }
+      if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', scheduleAuto);
+      else if (reduceMotion.addListener) reduceMotion.addListener(scheduleAuto);
+
+      function goToProduct(k) {
+        var best = 0, bestDist = Infinity;
+        for (var i = k; i < n; i += u) {
+          var d = ((i - active) % n + n) % n;
+          if (d > n / 2) d -= n;
+          if (Math.abs(d) < Math.abs(bestDist)) { bestDist = d; best = i; }
+        }
+        go(bestDist === Infinity ? 0 : bestDist);
+      }
+
+      document.getElementById('feat-prev').addEventListener('click', function () { go(-1); });
+      document.getElementById('feat-next').addEventListener('click', function () { go(1); });
+
+      root.addEventListener('keydown', function (e) {
+        if (e.target !== root && e.target.closest('a, button') && !e.target.closest('.feat-controls')) return;
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      });
+
+      // Click a side bag to bring it to the centre
+      track.addEventListener('click', function (e) {
+        if (moved) return;
+        var li = e.target.closest('.feat-slide');
+        if (!li) return;
+        go(offsetOf(Number(li.dataset.index)));
+      });
+
+      // Swipe / drag (touch, pen and mouse). Vertical scrolling is left to the page.
+      var startX = 0, startY = 0, dragging = false, moved = false;
+      stage.addEventListener('pointerdown', function (e) {
+        if (e.button !== 0 || e.target.closest('a, button')) return;
+        dragging = true; moved = false;
+        startX = e.clientX; startY = e.clientY;
+      });
+      window.addEventListener('pointerup', function (e) {
+        if (!dragging) return;
+        dragging = false;
+        var dx = e.clientX - startX, dy = e.clientY - startY;
+        if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          moved = true;
+          go(dx < 0 ? 1 : -1);
+          setTimeout(function () { moved = false; }, 0);
+        }
+      });
+      window.addEventListener('pointercancel', function () { dragging = false; });
+
+      var raf = 0;
+      window.addEventListener('resize', function () {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function () { layout(false); });
+      });
+
+      layout(false);
+      updateCard(false);
+      scheduleAuto();
+    })();
+  </script>
+
+</body>
+</html>
