@@ -73,7 +73,7 @@ window.BLAZO_SERVICES = [
   {
     name: 'Pet Grooming',
     tag: 'By Appointment',
-    cardPhoto: 'assets/grooming-shih-tzu.jpg',
+    cardPhoto: 'assets/grooming-shih-tzu.webp',
     cardPhotoAlt: 'Long-coated Shih Tzu with braided ears sitting on a grooming table',
     cardPhotoPosition: 'center 62%',
     cardColor: '#163863',
@@ -81,16 +81,8 @@ window.BLAZO_SERVICES = [
     textShade: 'top',
     products: [
       {
-        name: 'Coat Care & Styling',
-        photo: 'assets/grooming-shih-tzu.jpg',
-        photoAlt: 'Long-coated Shih Tzu with braided ears sitting on a grooming table',
-        photoPosition: 'center 62%',
-        description: 'Calm, gentle grooming that keeps long coats neat, brushed and styled.',
-        includes: ['Brushing & detangling', 'Coat styling', 'Gentle handling']
-      },
-      {
         name: 'Full Groom',
-        photo: 'assets/grooming-full-groom.jpg',
+        photo: 'assets/grooming-full-groom.webp',
         photoAlt: 'Long-haired Chihuahua surrounded by hands holding scissors, a brush, a mirror, clippers and a nail clipper',
         photoPosition: 'center 45%',
         description: 'A complete grooming session, from bath to finishing touches.',
@@ -98,14 +90,15 @@ window.BLAZO_SERVICES = [
       },
       {
         name: 'Bath & Brush',
-        photo: '',
-        photoAlt: '',
+        photo: 'assets/grooming-bath-brush.webp',
+        photoAlt: 'Wet puppy wrapped in a pink towel after a bath',
+        photoPosition: 'center 45%',
         description: 'A fresh bath and a good brush-out between full grooms.',
         includes: ['Bath with pet shampoo', 'Towel & blow-dry', 'Brush-out']
       },
       {
         name: 'Hygiene & Maintenance Care',
-        photo: 'assets/grooming-hygiene.jpg',
+        photo: 'assets/grooming-hygiene.webp',
         photoAlt: 'White Maltese puppy on linen beside a slicker brush, comb, shampoo bottle, towel, nail clipper and thinning scissors',
         photoPosition: 'center 46%',
         description: 'Regular upkeep that keeps your pet clean and comfortable.',
@@ -118,10 +111,10 @@ window.BLAZO_SERVICES = [
   {
     name: 'Dog Food',
     tag: 'In-Store',
-    cardPhoto: 'assets/service-dog-food.jpg',
-    cardPhotoAlt: 'Yellow Labrador eating from a cream bowl',
-    cardPhotoPosition: 'center 84%',
-    cardColor: '#e5dfcf',
+    cardPhoto: 'assets/service-dog-food.webp',
+    cardPhotoAlt: 'Curly-haired dog peeking over a bag of Dibaq Sense dog food',
+    cardPhotoPosition: 'center 40%',
+    cardColor: '#fe8340',
     products: [
       {
         name: '100% Real Chicken',
@@ -154,11 +147,10 @@ window.BLAZO_SERVICES = [
   {
     name: 'Cat Food',
     tag: 'In-Store',
-    cardPhoto: 'assets/service-cat-food.jpg',
-    cardPhotoAlt: 'Grey tabby kitten eating kibble from an orange bowl',
-    cardPhotoPosition: 'center bottom',
-    cardColor: '#e5f5ce',
-    cardFit: 'cat-stage',
+    cardPhoto: 'assets/service-cat-food.webp',
+    cardPhotoAlt: 'Tabby and white cat eating pâté from a tin',
+    cardPhotoPosition: 'center 56%',
+    cardColor: '#fdb3c4',
     products: [
       {
         name: 'MAXI Cat Adult Tuna & Salmon',
@@ -191,12 +183,10 @@ window.BLAZO_SERVICES = [
   {
     name: 'Bird Food',
     tag: 'In-Store',
-    cardPhoto: 'assets/service-bird-food.jpg',
-    cardPhotoAlt: 'Budgie, finch, and canary with a pouch of wholesome millet mix',
-    cardPhotoPosition: 'center 14%',
-    cardColor: '#8f521b',
-    darkCard: true,
-    textShade: 'top',
+    cardPhoto: 'assets/service-bird-food.webp',
+    cardPhotoAlt: 'Macaw taking seeds and fruit from a hand',
+    cardPhotoPosition: 'center 40%',
+    cardColor: '#b67b75',
     products: [
       {
         name: 'Happy Wings Foxtail Millets',
@@ -229,8 +219,8 @@ window.BLAZO_SERVICES = [
   {
     name: 'Pet Care Products',
     tag: 'In-Store',
-    cardPhoto: 'assets/service-pet-care.jpg',
-    cardPhotoWide: 'assets/service-pet-care-wide.jpg',
+    cardPhoto: 'assets/service-pet-care.webp',
+    cardPhotoWide: 'assets/service-pet-care-wide.webp',
     cardPhotoAlt: 'Dalmatian balancing a gentle pet cleanser bottle',
     cardPhotoPosition: '58% center',
     cardColor: '#5c5249',

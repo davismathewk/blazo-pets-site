@@ -59,7 +59,8 @@
 
 @font-face {
   font-family: 'Milkyway';
-  src: url('assets/milkyway.ttf?v=20261128q') format('truetype');
+  src: url('assets/milkyway.woff?v=20261128u') format('woff'),
+       url('assets/milkyway.ttf?v=20261128u') format('truetype');
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
@@ -247,7 +248,8 @@ body.continuous-site {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(12px, 1.04vw, 15px);
+  position: relative;
+  font-size: clamp(14px, 1.04vw, 15px);
   font-weight: 700;
   line-height: 1;
   color: #FFFFFF;
@@ -268,6 +270,33 @@ body.continuous-site {
   color: #03458D;
 }
 
+/* Invisible 44px-tall tap area on header links (no visual change). */
+.hero-brand-lockup {
+  position: relative;
+}
+.hero-ref-nav a::after,
+.hero-brand-lockup::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 44px;
+  min-height: 100%;
+  transform: translateY(-50%);
+}
+
+/* Header keyboard focus: ivory ring over dark bands, navy ring over light ones. */
+.hero-brand-lockup:focus-visible,
+.hero-ref-nav a:focus-visible {
+  outline: 2px solid var(--tri-surface);
+  outline-offset: 3px;
+}
+.hero-brand-lockup.on-light:focus-visible,
+.site-nav-wrap.on-light .hero-ref-nav a:focus-visible {
+  outline-color: var(--tri-primary);
+}
+
 
 /* Transparent header tricolor theme outside the Hero page */
 .hero-ref-header.is-scrolled .site-nav-wrap:not(.on-light) .nav-sliding-pill {
@@ -283,8 +312,32 @@ body.continuous-site {
   color: var(--tri-primary);
 }
 
+/* Soft ivory halo keeps navy header text readable when it passes over dark
+   photos (service cards, banners). Invisible on the ivory canvas; the header
+   itself stays fully transparent. */
+.hero-brand-lockup.on-light .hero-wordmark-text,
+.site-nav-wrap.on-light .hero-ref-nav a:not(.is-active) {
+  text-shadow:
+    0 0 2px color-mix(in srgb, var(--tri-surface) 85%, transparent),
+    0 0 10px color-mix(in srgb, var(--tri-surface) 70%, transparent);
+}
+.hero-brand-lockup.on-light .hero-emblem-svg {
+  filter:
+    drop-shadow(0 0 1.5px color-mix(in srgb, var(--tri-surface) 85%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, var(--tri-surface) 60%, transparent));
+}
+
 .site-nav-wrap.on-light .hero-ref-nav a {
   color: var(--tri-ink);
+}
+
+/* Past the hero, white header text gets a soft navy halo so links that hang
+   over the edge of a navy panel stay readable on the ivory canvas. */
+.hero-ref-header.is-scrolled .hero-brand-lockup:not(.on-light) .hero-wordmark-text,
+.hero-ref-header.is-scrolled .site-nav-wrap:not(.on-light) .hero-ref-nav a:not(.is-active) {
+  text-shadow:
+    0 0 2px color-mix(in srgb, var(--tri-primary) 70%, transparent),
+    0 0 10px color-mix(in srgb, var(--tri-primary) 55%, transparent);
 }
 
 .site-nav-wrap.on-light .hero-ref-nav a:not(.is-active):hover {
@@ -1443,7 +1496,7 @@ body.continuous-site {
   }
 
   .hero-ref-nav a {
-    font-size: 12px;
+    font-size: 14px;
     padding: 0.52em 0.85em;
   }
 

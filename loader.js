@@ -22,7 +22,7 @@
   var STORAGE_EPOCH_KEY = 'blazo_anim_epoch_v1';
 
   var CYCLE_MS = 760;           // Brisk terrier trot period matching reference video
-  var MIN_ENTRY_MS = 1520;      // 2 full walk cycles on initial entry
+  var MIN_ENTRY_MS = 760;       // 1 walk cycle on initial entry (kept short on purpose)
   var MIN_TRANSITION_MS = 760;  // 1 full walk cycle when loading happens mid-session
   var ASSET_TIMEOUT_MS = 6500;  // Safety cap so a stalled asset never traps the viewer
 
@@ -669,7 +669,7 @@
       : Promise.resolve();
 
     return domComplete.then(function () {
-      var imgs = Array.prototype.slice.call(doc.querySelectorAll('img'));
+      var imgs = Array.prototype.slice.call(doc.querySelectorAll('img:not([loading="lazy"])'));
       var vids = Array.prototype.slice.call(doc.querySelectorAll('video'));
       var tasks = [fontsReady]
         .concat(imgs.map(waitForImageElement))
@@ -911,7 +911,7 @@
         if (stallTimer || releaseBufferLock) return;
         stallTimer = setTimeout(function () {
           stallTimer = null;
-          if (!vid.paused && vid.readyState < 3 && !isLoaderVisible) {
+          if (COVER_ON_BACKGROUND_LOADS && !vid.paused && vid.readyState < 3 && !isLoaderVisible) {
             releaseBufferLock = acquireLock(false);
           }
         }, 280);
@@ -1031,7 +1031,8 @@
     );
   }
 
-  if (origFetch) {
+  var COVER_ON_BACKGROUND_LOADS = false; // the site must never be hidden behind the loader after the entrance
+  if (origFetch && COVER_ON_BACKGROUND_LOADS) {
     window.fetch = function (input, init) {
       var p = origFetch(input, init);
       if (!isLoaderVisible) {
@@ -1041,7 +1042,7 @@
     };
   }
 
-  if (window.XMLHttpRequest) {
+  if (window.XMLHttpRequest && COVER_ON_BACKGROUND_LOADS) {
     var origSend = XMLHttpRequest.prototype.send;
     XMLHttpRequest.prototype.send = function () {
       var xhr = this;
@@ -1056,11 +1057,104 @@
   }
 
   /* ==========================================================================
+     7b. First-visit entrance: short and hard-capped, never a waiting room
+     The loader ends as soon as the hero can show its first frame (intro video
+     data, title and sky backdrop), and never later than GATE_MAX_MS after
+     navigation start. Everything below the fold loads lazily afterwards.
+     A failed or slow file can never hold the page. Without JavaScript the page
+     is never hidden.
+     ========================================================================== */
+  var GATE_MAX_MS = 2000;          // hard cap, measured from navigation start
+
+  function ensureProgressBar() {
+    if (!loaderEl) return null;
+    var wrap = loaderEl.querySelector('.blazo-progress');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.className = 'blazo-progress';
+      wrap.setAttribute('aria-hidden', 'true');
+      wrap.appendChild(document.createElement('span'));
+      loaderEl.appendChild(wrap);
+    }
+    return wrap.firstChild;
+  }
+
+  function heroFirstFrame(video) {
+    if (!video) return Promise.resolve();
+    if (video.readyState >= 2) return Promise.resolve();
+    return new Promise(function (resolve) {
+      video.addEventListener('loadeddata', resolve, { once: true });
+      video.addEventListener('error', resolve, { once: true });
+    });
+  }
+
+  function waitForGate() {
+    return new Promise(function (resolve) {
+      var bar = ensureProgressBar();
+      var total = 0, done = 0, finished = false;
+      var gate = window.__blazoGate = { items: 0, done: 0, reason: '', ms: 0 };
+
+      function finish(reason) {
+        if (finished) return;
+        finished = true;
+        gate.reason = reason;
+        gate.ms = Math.round(performance.now());
+        if (bar) bar.style.transform = 'scaleX(1)';
+        resolve();
+      }
+      function track(promise) {
+        total += 1;
+        gate.items = total;
+        Promise.resolve(promise).then(tick, tick);
+      }
+      function tick() {
+        done += 1;
+        gate.done = done;
+        if (bar) bar.style.transform = 'scaleX(' + (done / total).toFixed(3) + ')';
+        if (done >= total) finish('hero ready');
+      }
+
+      setTimeout(function () { finish('cap'); }, Math.max(0, GATE_MAX_MS - performance.now()));
+
+      function collect() {
+        track(preloadAssetImage('assets/studio-bg.jpg'));
+        var logo = document.querySelector('#home .hero-main-logo');
+        if (logo) track(waitForImageElement(logo));
+        track(heroFirstFrame(document.getElementById('dog-intro')));
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', collect, { once: true });
+      } else {
+        collect();
+      }
+    });
+  }
+
+  // After the reveal, quietly warm the popup product photos on fast connections
+  function prefetchProductPhotos() {
+    var c = navigator.connection;
+    if (c && (c.saveData || /(^|-)2g|3g/.test(c.effectiveType || ''))) return;
+    var list = window.BLAZO_SERVICES;
+    if (!Array.isArray(list)) return;
+    var urls = [];
+    list.forEach(function (s) {
+      (s && Array.isArray(s.products) ? s.products : []).forEach(function (p) {
+        if (p && typeof p.photo === 'string' && /^assets\//.test(p.photo) && urls.indexOf(p.photo) === -1) urls.push(p.photo);
+      });
+    });
+    var idle = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1200); };
+    idle(function () {
+      urls.forEach(function (u) { var im = new Image(); im.decoding = 'async'; im.src = u; });
+    });
+  }
+  window.addEventListener('blazo:reveal', function () { setTimeout(prefetchProductPhotos, 2500); }, { once: true });
+
+  /* ==========================================================================
      8. Initial Entry Gate: Require >= 2 Pages Completely Loaded Before Reveal
      ========================================================================== */
   function areCurrentMediaImmediatelyReady() {
     if (document.readyState !== 'complete') return false;
-    var imgs = document.querySelectorAll('img');
+    var imgs = document.querySelectorAll('img:not([loading="lazy"])');
     for (var i = 0; i < imgs.length; i++) {
       if (imgs[i].getAttribute('src') && !imgs[i].complete) return false;
     }
@@ -1073,6 +1167,12 @@
   }
 
   function runInitialBoot() {
+    // The inline 2 s cap already showed the page: never cover it again
+    if (window.__blazoSkip) {
+      try { saveSessionState(true); } catch (e) {}
+      return;
+    }
+    window.__blazoBooted = true;
     var currentPage = getCurrentPageName();
     var gateAlreadyDone = hasInitialGatePassed();
     var hadNavCurtain = false;
@@ -1084,7 +1184,7 @@
       // Initial website entry: keep loader active until full continuous page (fonts, images, videos) is ready
       var releaseBoot = acquireLock(true);
 
-      waitForDocumentResources(document).then(function () {
+      waitForGate().then(function () {
         loadedPages.add(currentPage);
         saveSessionState(true);
         releaseBoot(MIN_ENTRY_MS);
@@ -1092,33 +1192,15 @@
     } else if (!loadedPages.has(currentPage) || hadNavCurtain) {
       // Navigating to a page that had not yet been loaded
       var releasePage = acquireLock(true);
-      waitForDocumentResources(document).then(function () {
+      waitForGate().then(function () {
         loadedPages.add(currentPage);
         saveSessionState(true);
         releasePage(MIN_TRANSITION_MS);
       });
     } else {
-      // Page was already preloaded: only show loader if browser still needs >90ms to decode/buffer assets
-      if (areCurrentMediaImmediatelyReady()) {
-        if (isLoaderVisible && activeLockCount === 0) {
-          hideLoaderOverlay(0);
-        }
-      } else {
-        var delayedLock = null;
-        var grace = setTimeout(function () {
-          if (!areCurrentMediaImmediatelyReady()) {
-            delayedLock = acquireLock(true);
-          }
-        }, 90);
-
-        waitForDocumentResources(document).then(function () {
-          clearTimeout(grace);
-          if (delayedLock) {
-            delayedLock(MIN_TRANSITION_MS);
-          } else if (isLoaderVisible && activeLockCount === 0) {
-            hideLoaderOverlay(0);
-          }
-        });
+      // Page was already loaded in this tab: never show the loader again
+      if (isLoaderVisible && activeLockCount === 0) {
+        hideLoaderOverlay(0);
       }
     }
   }

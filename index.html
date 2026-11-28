@@ -28,12 +28,17 @@
   </script>
 
   <link rel="preload" href="assets/studio-bg.jpg" as="image" />
-  <link rel="preload" href="assets/milkyway.ttf?v=20261128r" as="font" type="font/ttf" crossorigin />
+  <meta name="theme-color" content="#0F2A47" />
+  <link rel="icon" href="assets/favicon.svg?v=20261128u" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png?v=20261128u" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20261128u" />
+  <link rel="preload" href="assets/milkyway.woff?v=20261128u" as="font" type="font/woff" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261128r" />
-  <link rel="stylesheet" href="contact.css?v=20261128r" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css?v=20261128u" />
+  <link rel="stylesheet" href="contact.css?v=20261128u" />
   <style id="blazo-loader-critical">
     #site-header,.hero-ref-header,.hero-ref-header.is-scrolled{background:transparent!important;background-color:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:none!important;box-shadow:none!important}
     .blazo-loader{position:fixed;inset:0;z-index:999999;background-color:#2A98D8;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .42s cubic-bezier(.22,1,.36,1),visibility .42s cubic-bezier(.22,1,.36,1)}
@@ -47,10 +52,13 @@
     html.blazo-gate-locked body>*:not(#blazo-loader):not(script):not(iframe){visibility:hidden!important}
     html.blazo-loading body *:not(#blazo-loader):not(#blazo-loader *){animation-play-state:paused!important}
     .blazo-dog-svg{position:relative;z-index:1;width:min(136px,24vw,22vh);height:auto;display:block;user-select:none;pointer-events:none;overflow:visible;will-change:transform}
-    .blazo-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.blazo-progress{position:absolute;z-index:1;left:50%;top:calc(50% + min(136px,24vw,22vh)/2 + 18px);width:min(120px,32vw);height:3px;transform:translateX(-50%);border-radius:2px;background:rgba(255,255,255,.32);overflow:hidden;pointer-events:none;transition:opacity .2s ease-out}
+    .blazo-progress>span{display:block;width:100%;height:100%;background:#fff;transform:scaleX(0);transform-origin:left center;transition:transform .3s ease-out}
+    .blazo-loader.is-exiting .blazo-progress{opacity:0}
+        .blazo-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
   <script>
-    (function(){if(location.search.indexOf('blazo_preload=1')!==-1)return;try{var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];if(n&&n.type==='reload'){sessionStorage.removeItem('blazo_two_page_gate_v1');sessionStorage.removeItem('blazo_loaded_pages_v1');sessionStorage.removeItem('blazo_nav_curtain_v1');sessionStorage.removeItem('blazo_anim_epoch_v1');}var g=sessionStorage.getItem('blazo_two_page_gate_v1')==='1';var p=JSON.parse(sessionStorage.getItem('blazo_loaded_pages_v1')||'[]');if(!g||p.length<1){L();}}catch(e){L();}function L(){var r=document.documentElement;r.classList.add('blazo-loading','blazo-gate-locked');try{if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('blazo-entrance');}catch(x){}}})();
+    (function(){if(location.search.indexOf('blazo_preload=1')!==-1)return;try{var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];if(n&&n.type==='reload'){sessionStorage.removeItem('blazo_two_page_gate_v1');sessionStorage.removeItem('blazo_loaded_pages_v1');sessionStorage.removeItem('blazo_nav_curtain_v1');sessionStorage.removeItem('blazo_anim_epoch_v1');}var g=sessionStorage.getItem('blazo_two_page_gate_v1')==='1';var p=JSON.parse(sessionStorage.getItem('blazo_loaded_pages_v1')||'[]');if(!g||p.length<1){L();}}catch(e){L();}function L(){var r=document.documentElement;r.classList.add('blazo-loading','blazo-gate-locked');setTimeout(function(){if(window.__blazoBooted)return;window.__blazoSkip=true;r.classList.remove('blazo-loading','blazo-gate-locked','blazo-entrance');},2000);try{if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches))r.classList.add('blazo-entrance');}catch(x){}}})();
   </script>
 </head>
 <body class="continuous-site">
@@ -91,7 +99,7 @@
       </g>
     </svg>
   </div>
-  <script src="loader.js?v=20261128r"></script>
+  <script src="loader.js?v=20261128u" defer></script>
 
   <a class="skip-link" href="#site-main">Skip to main content</a>
 
@@ -222,7 +230,7 @@
     <section id="about" class="about-continuous-section" aria-labelledby="about-heading">
       <div class="about-inner">
         <div class="about-banner">
-          <img class="about-banner-img" src="assets/about-banner.jpg?v=20261128r" alt="A groomer brushing a Shih Tzu on a grooming table" width="1080" height="676" loading="lazy" decoding="async" />
+          <img class="about-banner-img" src="assets/about-banner.webp?v=20261128u" alt="A groomer brushing a Shih Tzu on a grooming table" width="1080" height="676" loading="lazy" decoding="async" />
           <h2 id="about-heading" class="about-heading">About Us</h2>
         </div>
 
@@ -276,7 +284,7 @@
           <li class="review-card">
             <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-1">
               <span class="review-photo" aria-hidden="true">
-                <img src="assets/review-1.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 30%;" />
+                <img src="assets/review-1.webp?v=20261128u" alt="" width="640" height="640" loading="lazy" decoding="async" style="object-position: 50% 30%;" />
               </span>
               <span class="review-plus" aria-hidden="true"></span>
               <span class="review-name">Ananya</span>
@@ -287,7 +295,7 @@
           <li class="review-card">
             <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-2">
               <span class="review-photo" aria-hidden="true">
-                <img src="assets/review-2.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 50%;" />
+                <img src="assets/review-2.webp?v=20261128u" alt="" width="640" height="640" loading="lazy" decoding="async" style="object-position: 50% 50%;" />
               </span>
               <span class="review-plus" aria-hidden="true"></span>
               <span class="review-name">Meera</span>
@@ -298,7 +306,7 @@
           <li class="review-card">
             <button type="button" class="review-toggle" aria-expanded="false" aria-controls="review-text-3">
               <span class="review-photo" aria-hidden="true">
-                <img src="assets/review-3.jpg?v=20261128r" alt="" width="800" height="800" loading="lazy" decoding="async" style="object-position: 50% 45%;" />
+                <img src="assets/review-3.webp?v=20261128u" alt="" width="480" height="480" loading="lazy" decoding="async" style="object-position: 50% 45%;" />
               </span>
               <span class="review-plus" aria-hidden="true"></span>
               <span class="review-name">Sneha</span>
@@ -581,8 +589,8 @@
   </div>
 
   <!-- Services & products content: edit products.js (guide at the top of that file) -->
-  <script src="featured.js?v=20261128r"></script>
-  <script src="products.js?v=20261128r"></script>
+  <script src="featured.js?v=20261128u"></script>
+  <script src="products.js?v=20261128u"></script>
   <script>
     /* ========================================================================
        1. Smooth Sliding Pill Navigation & Continuous Scroll Spy
@@ -646,6 +654,8 @@
       const darkHeaderBands = [
         document.getElementById('home'),
         document.querySelector('.about-banner'),
+        document.querySelector('.about-growth'),
+        document.getElementById('feat-card'),
         document.querySelector('.contact-studio-hero'),
         document.querySelector('.owner-wa-shell'),
         document.getElementById('site-footer')
@@ -896,7 +906,7 @@
         if (s.fit) a.dataset.fit = s.fit;
         const im = el('img');
         im.alt = s.alt;
-        im.loading = 'eager';
+        im.loading = 'lazy';
         im.decoding = 'async';
         im.style.objectPosition = s.pos;
         im.addEventListener('error', function () {
