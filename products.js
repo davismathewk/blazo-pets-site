@@ -64,7 +64,7 @@
    - To remove a product, delete it from "{" to "},".
    - The order here is the order on the website (first product shows first).
    - A missing photo shows a neutral "Photo coming soon" box; nothing breaks.
-   - Contact number for WhatsApp buttons is set in index.html (search 919895212801).
+   - Contact number for WhatsApp buttons is set in index.html (search 917034703838).
    - The WhatsApp button sends: "I would like to know more about this product: <product name>".
    ========================================================================== */
 

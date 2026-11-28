@@ -33,7 +33,7 @@
      It pauses on hover, keyboard focus, touch, the pause button, when the
      section is off screen, and never moves for visitors who turned on
      "reduce motion". The speed is AUTO_MS in index.html.
-   - The WhatsApp number is set in index.html (search 919895212801).
+   - The WhatsApp number is set in index.html (search 917034703838).
    ========================================================================== */
 
 window.BLAZO_FEATURED = {

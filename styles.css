@@ -59,8 +59,8 @@
 
 @font-face {
   font-family: 'Milkyway';
-  src: url('assets/milkyway.woff?v=20261129a') format('woff'),
-       url('assets/milkyway.ttf?v=20261129a') format('truetype');
+  src: url('assets/milkyway.woff?v=20261129b') format('woff'),
+       url('assets/milkyway.ttf?v=20261129b') format('truetype');
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
