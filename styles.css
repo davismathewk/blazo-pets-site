@@ -59,8 +59,8 @@
 
 @font-face {
   font-family: 'Milkyway';
-  src: url('assets/milkyway.woff?v=20261128w') format('woff'),
-       url('assets/milkyway.ttf?v=20261128w') format('truetype');
+  src: url('assets/milkyway.woff?v=20261129a') format('woff'),
+       url('assets/milkyway.ttf?v=20261129a') format('truetype');
   font-weight: 400 800;
   font-style: normal;
   font-display: swap;
@@ -2277,4 +2277,48 @@ html.m-ready .about-statement.is-seen .st {
   .card-action-link {
     transition: none;
   }
+}
+
+/* ==========================================================================
+   Brand lockup (2026-11-28): traced emblem + Cinzel Bold gradient wordmark
+   (assets/logo-emblem.svg, assets/logo-wordmark.svg). Fixed brand colours,
+   so a soft shadow keeps them crisp over the sky, photos and ivory.
+   ========================================================================== */
+.hero-brand-lockup {
+  align-items: center;
+  gap: clamp(6px, 0.6vw, 10px);
+}
+.hero-emblem-svg.brand-emblem {
+  height: clamp(36px, 3.3vw, 52px);
+  width: auto;
+}
+.brand-wordmark {
+  display: block;
+  height: clamp(24px, 2.35vw, 36px);
+  width: auto;
+  flex-shrink: 0;
+}
+.hero-ref-header .brand-emblem,
+.hero-ref-header .brand-wordmark {
+  filter: drop-shadow(0 1px 1.5px rgba(8, 24, 42, 0.45)) drop-shadow(0 0 8px rgba(8, 24, 42, 0.18));
+}
+.hero-brand-lockup.on-light .hero-emblem-svg.brand-emblem {
+  filter: drop-shadow(0 1px 1.5px rgba(8, 24, 42, 0.25));
+}
+.studio-footer-brand .brand-emblem {
+  height: 52px;
+}
+.studio-footer-brand .brand-wordmark {
+  height: 36px;
+}
+.brand-tagline {
+  display: block;
+  height: 26px;
+  width: auto;
+  margin: 6px 0 0 calc(52px + 10px + 40px);
+  opacity: 0.9;
+}
+@media (max-width: 768px) {
+  .hero-emblem-svg.brand-emblem { height: 34px; }
+  .brand-wordmark { height: 22px; }
 }

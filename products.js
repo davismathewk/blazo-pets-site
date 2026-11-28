@@ -117,12 +117,12 @@ window.BLAZO_SERVICES = [
     cardColor: '#fe8340',
     products: [
       {
-        name: '100% Real Chicken',
-        photo: 'assets/dog-food-real-chicken.webp',
-        photoAlt: '100% Real Chicken dog food, 3 kg bag with a golden retriever in a red cape',
+        name: 'Libra Puppy with Chicken',
+        photo: 'assets/dog-food-libra-puppy.webp',
+        photoAlt: 'Libra Puppy with Chicken dog food, 3 kg bag with an Australian shepherd puppy',
         photoFit: 'packshot',
-        description: 'Chicken-based dry food made for everyday feeding, to keep your dog healthy, active and strong.',
-        includes: ['Made with real chicken', 'Supports growth & a shiny coat', 'Free from antibiotics & hormones']
+        description: 'Libra by Affinity dry food for puppies, with chicken. 3 kg pack.',
+        includes: ['Supports optimal growth', 'Vitamins & minerals', '29% protein']
       },
       {
         name: 'Canine Creek Life Preservation Formula',
@@ -153,12 +153,12 @@ window.BLAZO_SERVICES = [
     cardColor: '#fdb3c4',
     products: [
       {
-        name: 'MAXI Cat Adult Tuna & Salmon',
-        photo: 'assets/cat-food-maxi.webp',
-        photoAlt: 'MAXI Cat Adult Tuna and Salmon cat food, 1.2 kg bag with a grey and white long-haired cat',
+        name: 'BonaCibo Adult Cat',
+        photo: 'assets/dog-food-bonacibo-cat.webp',
+        photoAlt: 'BonaCibo Adult Cat food, chicken with anchovy and rice, 2 kg bag',
         photoFit: 'packshot',
-        description: 'Dry food for adult cats, made with tuna, egg and salmon.',
-        includes: ['Hair ball protection', 'Healthy skin & coat', 'Taurine for a healthy heart']
+        description: 'Super premium cat food with chicken, anchovy and rice, for adult cats of all breeds. 2 kg pack.',
+        includes: ['36% protein, 16% fat', 'Low grain, non-GMO, soy free', 'Urinary health support & immune care']
       },
       {
         name: 'Mewow Persian Adult',
