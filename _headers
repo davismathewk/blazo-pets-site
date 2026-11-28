@@ -1,0 +1,7 @@
+# Cloudflare Pages response headers.
+# HTML, CSS and JS keep the Pages default (always revalidate, cheap 304 when unchanged).
+
+# Photos, videos and fonts: reuse for 4 hours, then refresh in the background.
+# Kept short because some images are replaced under the same file name.
+/assets/*
+  Cache-Control: public, max-age=14400, stale-while-revalidate=86400

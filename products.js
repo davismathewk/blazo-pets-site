@@ -73,10 +73,10 @@ window.BLAZO_SERVICES = [
   {
     name: 'Pet Grooming',
     tag: 'By Appointment',
-    cardPhoto: 'assets/grooming-shih-tzu.webp',
-    cardPhotoAlt: 'Long-coated Shih Tzu with braided ears sitting on a grooming table',
-    cardPhotoPosition: 'center 62%',
-    cardColor: '#163863',
+    cardPhoto: 'assets/grooming-westie-bath.webp',
+    cardPhotoAlt: 'West Highland terrier in a bath tub wrapped in a teal towel, beside shampoo bottles and a sponge',
+    cardPhotoPosition: '55% center',
+    cardColor: '#8fc6da',
     darkCard: true,
     textShade: 'top',
     products: [
